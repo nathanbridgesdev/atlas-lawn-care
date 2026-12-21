@@ -25,6 +25,8 @@ replay_pid*
 
 # Local secrets and personal Claude settings
 .env
+.env.*
+!.env.example
 .claude/settings.local.json
 
 # IntelliJ project files (local only)
